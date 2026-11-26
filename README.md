@@ -26,7 +26,7 @@ El proyecto busca combinar lógica de programación, gestión de estados y una i
 Captura
 
 <div align="center">
-<img src="./src/assets/capturas/1-4linea.png" width="90%" alt="Interfaz de 1-4 en Línea">
+<img src="./src/assets/1-4linea.png" width="90%" alt="Interfaz de 1-4 en Línea">
 </div>
 
 Funcionalidades
