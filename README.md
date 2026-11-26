@@ -1,50 +1,87 @@
 <div align="center">
 
-🎮 1-4 EN LÍNEA
-¡Cuatro fichas, una victoria!
+1-4 EN LÍNEA
 
-Un juego de estrategia para dos jugadores desarrollado con React.
+Juego desarrollado con React y JavaScript
 
-<br>
+<br/>
 
 <a href="https://1-4enlinea.netlify.app/">
-<img src="https://img.shields.io/badge/JUGAR%20AHORA-6366F1?style=for-the-badge&logo=gamepad&logoColor=white" alt="Jugar ahora">
+<img src="https://img.shields.io/badge/DEMO-6366F1?style=for-the-badge" alt="Demo">
 </a>
 <a href="https://github.com/ovelar-C/1-4-linea">
-<img src="https://img.shields.io/badge/VER%20CÓDIGO-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Ver código">
+<img src="https://img.shields.io/badge/GITHUB-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
+<br/><br/>
+
 </div>
 
-🕹️ Sobre el juego
+Sobre el proyecto
 
-1-4 en Línea es un juego de estrategia para dos jugadores. El objetivo es conseguir conectar cuatro fichas del mismo color antes que el oponente.
+1-4 en Línea es un juego desarrollado utilizando React, JavaScript y CSS.
 
-Cada jugador debe pensar sus movimientos, anticiparse a su rival y encontrar la mejor estrategia para ganar.
+El proyecto busca combinar lógica de programación, gestión de estados y una interfaz interactiva para ofrecer una experiencia de juego sencilla y dinámica.
 
-📸 Captura del juego
+Captura
 
 <div align="center">
-<img src="./src/assets/capturas/1-4linea.png" width="85%" alt="Captura del juego 1-4 en Línea">
+<img src="./src/assets/capturas/1-4linea.png" width="90%" alt="Interfaz de 1-4 en Línea">
 </div>
 
-✨ Características
-Funcionalidad	Descripción
-🔴🟡 Dos jugadores	Partidas entre fichas rojas y amarillas
-🎯 Sistema de turnos	Alternancia de jugadores
-🏆 Detección de victoria	Reconocimiento de cuatro fichas en línea
-📊 Marcador	Registro de victorias
-🔄 Reiniciar	Posibilidad de comenzar una nueva partida
-🛠️ Tecnologías
+Funcionalidades
+Sistema de juego interactivo.
+Gestión de turnos y movimientos.
+Detección de ganador.
+Registro de resultados.
+Reinicio de partida.
+Tecnologías
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
 
 </div>
 
-React: desarrollo de componentes e interfaz.
-JavaScript: lógica y funcionamiento del juego.
-CSS:
+React: construcción de componentes y manejo de la interfaz.
+JavaScript: lógica del juego.
+CSS: estilos y diseño visual.
+Custom Hooks: reutilización de lógica.
+Instalación
+
+Clonar el repositorio:
+
+bash
+git clone https://github.com/ovelar-C/1-4-linea.git
+
+
+Ingresar al directorio:
+
+bash
+cd 1-4-linea
+
+
+Instalar dependencias:
+
+bash
+npm install
+
+
+Ejecutar el proyecto:
+
+bash
+npm run dev
+
+Autor
+
+Ovelar C.
+
+GitHub
+
+<div align="center">
+
+Desarrollado como proyecto de práctica frontend.
+
+</div>
