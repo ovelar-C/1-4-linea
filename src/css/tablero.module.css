@@ -1,0 +1,58 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.tablero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: blueviolet;
+
+    padding: 1rem;
+    border-radius: 40px;
+    
+
+}
+.fila{
+    display: flex;
+    background-color: brown;
+    align-items: center;
+    justify-content: center;
+}
+.columna{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:rgb(250, 248, 248);
+    cursor:pointer;
+    background-color: blueviolet;
+    width: 40px;
+    height: 40px;
+    padding: 20px;
+
+
+}
+.seleccionada{
+    background-color: rgb(168, 144, 121);
+}
+.ficha{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(36, 39, 39);
+    border-radius: 50%;
+
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+}
+.fichaO {
+    background-color: red;
+}
+
+.fichaX {
+    background-color: yellow;
+}
